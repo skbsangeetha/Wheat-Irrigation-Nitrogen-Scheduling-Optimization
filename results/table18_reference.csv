@@ -1,0 +1,5 @@
+schedule,yield_t,water_m3,events,percolation,violations
+Static calendar,6.5,4100.0,8,106.691,21.0
+Refill,6.5,2703.07,8,0.0,0.0
+Optimised rule,6.499439794966278,2654.473216396745,61,0.0,0.0
+Dynamic programming,6.5,2660.0,34,0.0,0.0

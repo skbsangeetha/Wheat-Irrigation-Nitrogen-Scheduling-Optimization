@@ -1,0 +1,5 @@
+encoding,variant,fitness,feasible_runs
+daily,SSA-HHO,-549.296233855099,0
+daily,SSA-HHO-C,-549.100950959315,0
+rule,SSA-HHO,4.145437442846214,30
+rule,SSA-HHO-C,4.108187173803839,30
